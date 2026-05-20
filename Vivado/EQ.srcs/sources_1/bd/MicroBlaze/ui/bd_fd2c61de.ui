@@ -1,0 +1,59 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.64455",
+   "Default View_TopLeft":"-113,-116",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port usb_uart -pg 1 -lvl 6 -x 1680 -y 390 -defaultsOSRD
+preplace port port-id_sys_clock -pg 1 -lvl 0 -x 0 -y 490 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x 0 -y 410 -defaultsOSRD
+preplace port port-id_SDI_0 -pg 1 -lvl 6 -x 1680 -y 120 -defaultsOSRD
+preplace port port-id_CONV_0 -pg 1 -lvl 6 -x 1680 -y 140 -defaultsOSRD
+preplace port port-id_SCK_0 -pg 1 -lvl 6 -x 1680 -y 160 -defaultsOSRD
+preplace port port-id_SDO_0 -pg 1 -lvl 0 -x 0 -y 310 -defaultsOSRD
+preplace port port-id_SDI_1 -pg 1 -lvl 6 -x 1680 -y 60 -defaultsOSRD
+preplace port port-id_CONV_1 -pg 1 -lvl 6 -x 1680 -y 80 -defaultsOSRD
+preplace port port-id_SCK_1 -pg 1 -lvl 6 -x 1680 -y 100 -defaultsOSRD
+preplace port port-id_SDO_1 -pg 1 -lvl 0 -x 0 -y 90 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 110 -y 480 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 3 -x 820 -y 220 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 4 -x 1220 -y 230 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 2 -x 380 -y 220 -defaultsOSRD
+preplace inst rst_clk_wiz_0_30M -pg 1 -lvl 2 -x 380 -y 430 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 4 -x 1220 -y 420 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 5 -x 1520 -y 270 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 5 -x 1520 -y 400 -defaultsOSRD
+preplace inst EqWrapper_0 -pg 1 -lvl 5 -x 1520 -y 110 -defaultsOSRD
+preplace netloc clk_wiz_0_locked 1 1 1 210 470n
+preplace netloc mdm_1_debug_sys_rst 1 1 2 210 150 550
+preplace netloc microblaze_0_Clk 1 1 4 200 140 560 120 1080 130 1370
+preplace netloc reset_1 1 0 2 20 410 NJ
+preplace netloc rst_clk_wiz_0_30M_bus_struct_reset 1 2 2 570J 130 1070
+preplace netloc rst_clk_wiz_0_30M_mb_reset 1 2 1 580 250n
+preplace netloc rst_clk_wiz_0_30M_peripheral_aresetn 1 2 3 NJ 470 1070 520 1380
+preplace netloc sys_clock_1 1 0 1 NJ 490
+preplace netloc SDO_1_1 1 0 5 NJ 90 NJ 90 NJ 90 NJ 90 NJ
+preplace netloc SDO_0_1 1 0 5 20J 110 NJ 110 NJ 110 NJ 110 NJ
+preplace netloc EqWrapper_0_SDI2 1 5 1 NJ 120
+preplace netloc EqWrapper_0_CONV2 1 5 1 NJ 140
+preplace netloc EqWrapper_0_SCK2 1 5 1 NJ 160
+preplace netloc EqWrapper_0_SDI 1 5 1 NJ 60
+preplace netloc EqWrapper_0_CONV 1 5 1 NJ 80
+preplace netloc EqWrapper_0_SCK 1 5 1 NJ 100
+preplace netloc axi_smc_M00_AXI 1 4 1 N 380
+preplace netloc axi_smc_M01_AXI 1 4 1 1360 70n
+preplace netloc axi_uartlite_0_UART 1 5 1 NJ 390
+preplace netloc microblaze_0_M_AXI_DP 1 3 1 1060 240n
+preplace netloc microblaze_0_debug 1 2 1 N 210
+preplace netloc microblaze_0_dlmb_1 1 3 1 N 200
+preplace netloc microblaze_0_ilmb_1 1 3 1 N 220
+levelinfo -pg 1 0 110 380 820 1220 1520 1680
+pagesize -pg 1 -db -bbox -sgen -120 0 1790 550
+"
+}
+{
+   "da_axi4_cnt":"15",
+   "da_board_cnt":"3",
+   "da_mb_cnt":"2"
+}

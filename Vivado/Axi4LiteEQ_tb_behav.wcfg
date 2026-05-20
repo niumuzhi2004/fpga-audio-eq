@@ -1,0 +1,1480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="Eq_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="Eq_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="923,348.925 ns"></ZoomStartTime>
+      <ZoomEndTime time="924,051.926 ns"></ZoomEndTime>
+      <Cursor1Time time="923,990.925 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="270"></NameColumnWidth>
+      <ValueColumnWidth column_width="58"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="12" />
+   <wave_markers>
+      <marker time="854421099" label="" />
+   </wave_markers>
+   <wvobject fp_name="group397" type="group">
+      <obj_property name="label">Testbench</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/Eq_tb/S_AXI_ACLK" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ACLK</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ACLK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_ARESETN" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARESETN</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARESETN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_AWADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_AWVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_AWREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_WDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_WDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_WSTRB" type="array">
+         <obj_property name="ElementShortName">S_AXI_WSTRB[3:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WSTRB[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_WVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_WREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_ARADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_ARVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_ARREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_RDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_RDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_RRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_RRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_RVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_RREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_BRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_BRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_BVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/S_AXI_BREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/wrAddr" type="array">
+         <obj_property name="ElementShortName">wrAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">wrAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/wrData" type="array">
+         <obj_property name="ElementShortName">wrData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">wrData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/wr" type="logic">
+         <obj_property name="ElementShortName">wr</obj_property>
+         <obj_property name="ObjectShortName">wr</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/wrDone" type="logic">
+         <obj_property name="ElementShortName">wrDone</obj_property>
+         <obj_property name="ObjectShortName">wrDone</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/rdAddr" type="array">
+         <obj_property name="ElementShortName">rdAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">rdAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/rdData" type="array">
+         <obj_property name="ElementShortName">rdData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rdData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/rd" type="logic">
+         <obj_property name="ElementShortName">rd</obj_property>
+         <obj_property name="ObjectShortName">rd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/rdDone" type="logic">
+         <obj_property name="ElementShortName">rdDone</obj_property>
+         <obj_property name="ObjectShortName">rdDone</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/y" type="array">
+         <obj_property name="ElementShortName">y[0:999][31:0]</obj_property>
+         <obj_property name="ObjectShortName">y[0:999][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/xL" type="array">
+         <obj_property name="ElementShortName">xL[0:999][31:0]</obj_property>
+         <obj_property name="ObjectShortName">xL[0:999][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/xR" type="array">
+         <obj_property name="ElementShortName">xR[0:999][31:0]</obj_property>
+         <obj_property name="ObjectShortName">xR[0:999][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/SDO" type="logic">
+         <obj_property name="ElementShortName">SDO</obj_property>
+         <obj_property name="ObjectShortName">SDO</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/SDI" type="logic">
+         <obj_property name="ElementShortName">SDI</obj_property>
+         <obj_property name="ObjectShortName">SDI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/CONV" type="logic">
+         <obj_property name="ElementShortName">CONV</obj_property>
+         <obj_property name="ObjectShortName">CONV</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/SCK" type="logic">
+         <obj_property name="ElementShortName">SCK</obj_property>
+         <obj_property name="ObjectShortName">SCK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/SDO2" type="logic">
+         <obj_property name="ElementShortName">SDO2</obj_property>
+         <obj_property name="ObjectShortName">SDO2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/SDI2" type="logic">
+         <obj_property name="ElementShortName">SDI2</obj_property>
+         <obj_property name="ObjectShortName">SDI2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/CONV2" type="logic">
+         <obj_property name="ElementShortName">CONV2</obj_property>
+         <obj_property name="ObjectShortName">CONV2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/SCK2" type="logic">
+         <obj_property name="ElementShortName">SCK2</obj_property>
+         <obj_property name="ObjectShortName">SCK2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/n" type="array">
+         <obj_property name="ElementShortName">n[31:0]</obj_property>
+         <obj_property name="ObjectShortName">n[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/i" type="array">
+         <obj_property name="ElementShortName">i[31:0]</obj_property>
+         <obj_property name="ObjectShortName">i[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/j" type="array">
+         <obj_property name="ElementShortName">j[31:0]</obj_property>
+         <obj_property name="ObjectShortName">j[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/C_S_AXI_ADDR_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/C_S_AXI_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/CLK_PERIOD" type="other">
+         <obj_property name="ElementShortName">CLK_PERIOD</obj_property>
+         <obj_property name="ObjectShortName">CLK_PERIOD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/PAUSE" type="array">
+         <obj_property name="ElementShortName">PAUSE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">PAUSE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/CLK_PERIOD_2" type="other">
+         <obj_property name="ElementShortName">CLK_PERIOD_2</obj_property>
+         <obj_property name="ObjectShortName">CLK_PERIOD_2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/h_length" type="array">
+         <obj_property name="ElementShortName">h_length[31:0]</obj_property>
+         <obj_property name="ObjectShortName">h_length[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/x_length" type="array">
+         <obj_property name="ElementShortName">x_length[31:0]</obj_property>
+         <obj_property name="ObjectShortName">x_length[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/band_num" type="array">
+         <obj_property name="ElementShortName">band_num[31:0]</obj_property>
+         <obj_property name="ObjectShortName">band_num[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group484" type="group">
+      <obj_property name="label">EQ</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group686" type="group">
+      <obj_property name="label">HRAM1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group392" type="group">
+      <obj_property name="label">fir</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group156" type="group">
+      <obj_property name="label">EQ1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_ACLK" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ACLK</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ACLK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_ARESETN" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARESETN</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARESETN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_AWADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_AWVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_AWREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_WDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_WDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_WSTRB" type="array">
+         <obj_property name="ElementShortName">S_AXI_WSTRB[3:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WSTRB[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_WVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_WREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_ARADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_ARVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_ARREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_RDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_RDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_RRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_RRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_RVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_RREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_BRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_BRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_BVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_BREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/SDO" type="logic">
+         <obj_property name="ElementShortName">SDO</obj_property>
+         <obj_property name="ObjectShortName">SDO</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/SDI" type="logic">
+         <obj_property name="ElementShortName">SDI</obj_property>
+         <obj_property name="ObjectShortName">SDI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/CONV" type="logic">
+         <obj_property name="ElementShortName">CONV</obj_property>
+         <obj_property name="ObjectShortName">CONV</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/SCK" type="logic">
+         <obj_property name="ElementShortName">SCK</obj_property>
+         <obj_property name="ObjectShortName">SCK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/SDO2" type="logic">
+         <obj_property name="ElementShortName">SDO2</obj_property>
+         <obj_property name="ObjectShortName">SDO2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/SDI2" type="logic">
+         <obj_property name="ElementShortName">SDI2</obj_property>
+         <obj_property name="ObjectShortName">SDI2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/CONV2" type="logic">
+         <obj_property name="ElementShortName">CONV2</obj_property>
+         <obj_property name="ObjectShortName">CONV2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/SCK2" type="logic">
+         <obj_property name="ElementShortName">SCK2</obj_property>
+         <obj_property name="ObjectShortName">SCK2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/wrAddr" type="array">
+         <obj_property name="ElementShortName">wrAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">wrAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/wrData" type="array">
+         <obj_property name="ElementShortName">wrData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">wrData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/wr" type="logic">
+         <obj_property name="ElementShortName">wr</obj_property>
+         <obj_property name="ObjectShortName">wr</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/rdAddr" type="array">
+         <obj_property name="ElementShortName">rdAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">rdAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/rdData" type="array">
+         <obj_property name="ElementShortName">rdData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rdData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/rd" type="logic">
+         <obj_property name="ElementShortName">rd</obj_property>
+         <obj_property name="ObjectShortName">rd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_AWADDR_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWADDR_M[0:2][5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWADDR_M[0:2][5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_AWVALID_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWVALID_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWVALID_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_AWREADY_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWREADY_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWREADY_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_WDATA_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_WDATA_M[0:2][31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WDATA_M[0:2][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_WSTRB_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_WSTRB_M[0:2][3:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WSTRB_M[0:2][3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_WVALID_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_WVALID_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WVALID_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_WREADY_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_WREADY_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WREADY_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_ARADDR_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARADDR_M[0:2][5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARADDR_M[0:2][5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_ARVALID_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARVALID_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARVALID_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_ARREADY_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARREADY_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARREADY_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_RDATA_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_RDATA_M[0:2][31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RDATA_M[0:2][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_RRESP_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_RRESP_M[0:2][1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RRESP_M[0:2][1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_RVALID_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_RVALID_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RVALID_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_RREADY_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_RREADY_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RREADY_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_BRESP_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_BRESP_M[0:2][1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BRESP_M[0:2][1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_BVALID_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_BVALID_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BVALID_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/S_AXI_BREADY_M" type="array">
+         <obj_property name="ElementShortName">S_AXI_BREADY_M[0:2]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BREADY_M[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/wrAddrM" type="array">
+         <obj_property name="ElementShortName">wrAddrM[0:2][5:0]</obj_property>
+         <obj_property name="ObjectShortName">wrAddrM[0:2][5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/wrDataM" type="array">
+         <obj_property name="ElementShortName">wrDataM[0:2][31:0]</obj_property>
+         <obj_property name="ObjectShortName">wrDataM[0:2][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/wrM" type="array">
+         <obj_property name="ElementShortName">wrM[0:2]</obj_property>
+         <obj_property name="ObjectShortName">wrM[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/wrDoneM" type="array">
+         <obj_property name="ElementShortName">wrDoneM[0:2]</obj_property>
+         <obj_property name="ObjectShortName">wrDoneM[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/rdAddrM" type="array">
+         <obj_property name="ElementShortName">rdAddrM[0:2][5:0]</obj_property>
+         <obj_property name="ObjectShortName">rdAddrM[0:2][5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/rdDataM" type="array">
+         <obj_property name="ElementShortName">rdDataM[0:2][31:0]</obj_property>
+         <obj_property name="ObjectShortName">rdDataM[0:2][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/rdM" type="array">
+         <obj_property name="ElementShortName">rdM[0:2]</obj_property>
+         <obj_property name="ObjectShortName">rdM[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/rdDoneM" type="array">
+         <obj_property name="ElementShortName">rdDoneM[0:2]</obj_property>
+         <obj_property name="ObjectShortName">rdDoneM[0:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/i" type="array">
+         <obj_property name="ElementShortName">i[31:0]</obj_property>
+         <obj_property name="ObjectShortName">i[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/k" type="array">
+         <obj_property name="ElementShortName">k[31:0]</obj_property>
+         <obj_property name="ObjectShortName">k[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/attenD" type="array">
+         <obj_property name="ElementShortName">attenD[12:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">attenD[12:0][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/attenQ" type="array">
+         <obj_property name="ElementShortName">attenQ[12:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">attenQ[12:0][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/atten_counter_D" type="array">
+         <obj_property name="ElementShortName">atten_counter_D[3:0]</obj_property>
+         <obj_property name="ObjectShortName">atten_counter_D[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/atten_counter_Q" type="array">
+         <obj_property name="ElementShortName">atten_counter_Q[3:0]</obj_property>
+         <obj_property name="ObjectShortName">atten_counter_Q[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/band_counter_D" type="array">
+         <obj_property name="ElementShortName">band_counter_D[3:0]</obj_property>
+         <obj_property name="ObjectShortName">band_counter_D[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/band_counter_Q" type="array">
+         <obj_property name="ElementShortName">band_counter_Q[3:0]</obj_property>
+         <obj_property name="ObjectShortName">band_counter_Q[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/h_counter_D" type="array">
+         <obj_property name="ElementShortName">h_counter_D[8:0]</obj_property>
+         <obj_property name="ObjectShortName">h_counter_D[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/h_counter_Q" type="array">
+         <obj_property name="ElementShortName">h_counter_Q[8:0]</obj_property>
+         <obj_property name="ObjectShortName">h_counter_Q[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADC_data_D" type="array">
+         <obj_property name="ElementShortName">ADC_data_D[15:0]</obj_property>
+         <obj_property name="ObjectShortName">ADC_data_D[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADC_data_Q" type="array">
+         <obj_property name="ElementShortName">ADC_data_Q[15:0]</obj_property>
+         <obj_property name="ObjectShortName">ADC_data_Q[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/FIR_result_D" type="array">
+         <obj_property name="ElementShortName">FIR_result_D[15:0]</obj_property>
+         <obj_property name="ObjectShortName">FIR_result_D[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/FIR_result_Q" type="array">
+         <obj_property name="ElementShortName">FIR_result_Q[15:0]</obj_property>
+         <obj_property name="ObjectShortName">FIR_result_Q[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DAC_data_D" type="array">
+         <obj_property name="ElementShortName">DAC_data_D[23:0]</obj_property>
+         <obj_property name="ObjectShortName">DAC_data_D[23:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DAC_data_Q" type="array">
+         <obj_property name="ElementShortName">DAC_data_Q[23:0]</obj_property>
+         <obj_property name="ObjectShortName">DAC_data_Q[23:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/channel_D" type="logic">
+         <obj_property name="ElementShortName">channel_D</obj_property>
+         <obj_property name="ObjectShortName">channel_D</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/channel_Q" type="logic">
+         <obj_property name="ElementShortName">channel_Q</obj_property>
+         <obj_property name="ObjectShortName">channel_Q</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/nextState" type="array">
+         <obj_property name="ElementShortName">nextState[4:0]</obj_property>
+         <obj_property name="ObjectShortName">nextState[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/currState" type="array">
+         <obj_property name="ElementShortName">currState[4:0]</obj_property>
+         <obj_property name="ObjectShortName">currState[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/C_S_AXI_ADDR_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/C_S_AXI_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/H_LENGTH" type="array">
+         <obj_property name="ElementShortName">H_LENGTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">H_LENGTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/BAND_NUM" type="array">
+         <obj_property name="ElementShortName">BAND_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BAND_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/RAM_WIDTH" type="array">
+         <obj_property name="ElementShortName">RAM_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/RAM_ADDR_WIDTH" type="array">
+         <obj_property name="ElementShortName">RAM_ADDR_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_ADDR_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/BITS" type="array">
+         <obj_property name="ElementShortName">BITS[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BITS[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group217" type="group">
+      <obj_property name="label">FIR</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_ACLK" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ACLK</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ACLK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_ARESETN" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARESETN</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARESETN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_AWADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_AWVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_AWREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_WDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_WDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_WSTRB" type="array">
+         <obj_property name="ElementShortName">S_AXI_WSTRB[3:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WSTRB[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_WVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_WREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_ARADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_ARVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_ARREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_RDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_RDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_RRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_RRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_RVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_RREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_BRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_BRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_BVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/S_AXI_BREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/wrAddr" type="array">
+         <obj_property name="ElementShortName">wrAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">wrAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/wrData" type="array">
+         <obj_property name="ElementShortName">wrData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">wrData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/wr" type="logic">
+         <obj_property name="ElementShortName">wr</obj_property>
+         <obj_property name="ObjectShortName">wr</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/rdAddr" type="array">
+         <obj_property name="ElementShortName">rdAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">rdAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/rdData" type="array">
+         <obj_property name="ElementShortName">rdData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rdData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/rd" type="logic">
+         <obj_property name="ElementShortName">rd</obj_property>
+         <obj_property name="ObjectShortName">rd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/h_addr_D" type="array">
+         <obj_property name="ElementShortName">h_addr_D[8:0]</obj_property>
+         <obj_property name="ObjectShortName">h_addr_D[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/h_addr_Q" type="array">
+         <obj_property name="ElementShortName">h_addr_Q[8:0]</obj_property>
+         <obj_property name="ObjectShortName">h_addr_Q[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/coeff" type="array">
+         <obj_property name="ElementShortName">coeff[0:12][15:0]</obj_property>
+         <obj_property name="ObjectShortName">coeff[0:12][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/coeffAddr" type="array">
+         <obj_property name="ElementShortName">coeffAddr[8:0]</obj_property>
+         <obj_property name="ObjectShortName">coeffAddr[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/coeffWr" type="array">
+         <obj_property name="ElementShortName">coeffWr[12:0]</obj_property>
+         <obj_property name="ObjectShortName">coeffWr[12:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/x_addr_D" type="array">
+         <obj_property name="ElementShortName">x_addr_D[8:0]</obj_property>
+         <obj_property name="ObjectShortName">x_addr_D[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/x_addr_Q" type="array">
+         <obj_property name="ElementShortName">x_addr_Q[8:0]</obj_property>
+         <obj_property name="ObjectShortName">x_addr_Q[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/x_output_data" type="array">
+         <obj_property name="ElementShortName">x_output_data[1:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">x_output_data[1:0][15:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/x_output_data[1]" type="array">
+            <obj_property name="ElementShortName">[1][15:0]</obj_property>
+            <obj_property name="ObjectShortName">[1][15:0]</obj_property>
+            <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/x_output_data[0]" type="array">
+            <obj_property name="ElementShortName">[0][15:0]</obj_property>
+            <obj_property name="ObjectShortName">[0][15:0]</obj_property>
+            <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/x_input_data" type="array">
+         <obj_property name="ElementShortName">x_input_data[15:0]</obj_property>
+         <obj_property name="ObjectShortName">x_input_data[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/xAddr" type="array">
+         <obj_property name="ElementShortName">xAddr[8:0]</obj_property>
+         <obj_property name="ObjectShortName">xAddr[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/xBufferWr" type="array">
+         <obj_property name="ElementShortName">xBufferWr[1:0]</obj_property>
+         <obj_property name="ObjectShortName">xBufferWr[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/nextState" type="array">
+         <obj_property name="ElementShortName">nextState[3:0]</obj_property>
+         <obj_property name="ObjectShortName">nextState[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/currState" type="array">
+         <obj_property name="ElementShortName">currState[3:0]</obj_property>
+         <obj_property name="ObjectShortName">currState[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/i" type="array">
+         <obj_property name="ElementShortName">i[31:0]</obj_property>
+         <obj_property name="ObjectShortName">i[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/k" type="array">
+         <obj_property name="ElementShortName">k[31:0]</obj_property>
+         <obj_property name="ObjectShortName">k[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/m" type="array">
+         <obj_property name="ElementShortName">m[31:0]</obj_property>
+         <obj_property name="ObjectShortName">m[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/p" type="array">
+         <obj_property name="ElementShortName">p[31:0]</obj_property>
+         <obj_property name="ObjectShortName">p[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/attenD" type="array">
+         <obj_property name="ElementShortName">attenD[12:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">attenD[12:0][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/attenQ" type="array">
+         <obj_property name="ElementShortName">attenQ[12:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">attenQ[12:0][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_D" type="array">
+         <obj_property name="ElementShortName">acc_D[12:0][31:0]</obj_property>
+         <obj_property name="ObjectShortName">acc_D[12:0][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q" type="array">
+         <obj_property name="ElementShortName">acc_Q[12:0][31:0]</obj_property>
+         <obj_property name="ObjectShortName">acc_Q[12:0][31:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[12]" type="array">
+            <obj_property name="ElementShortName">[12][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[12][31:0]</obj_property>
+            <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[11]" type="array">
+            <obj_property name="ElementShortName">[11][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[11][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[10]" type="array">
+            <obj_property name="ElementShortName">[10][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[10][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[9]" type="array">
+            <obj_property name="ElementShortName">[9][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[9][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[8]" type="array">
+            <obj_property name="ElementShortName">[8][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[8][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[7]" type="array">
+            <obj_property name="ElementShortName">[7][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[7][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[6]" type="array">
+            <obj_property name="ElementShortName">[6][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[6][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[5]" type="array">
+            <obj_property name="ElementShortName">[5][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[5][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[4]" type="array">
+            <obj_property name="ElementShortName">[4][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[4][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[3]" type="array">
+            <obj_property name="ElementShortName">[3][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[3][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[2]" type="array">
+            <obj_property name="ElementShortName">[2][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[2][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[1]" type="array">
+            <obj_property name="ElementShortName">[1][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[1][31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/acc_Q[0]" type="array">
+            <obj_property name="ElementShortName">[0][31:0]</obj_property>
+            <obj_property name="ObjectShortName">[0][31:0]</obj_property>
+            <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/output_D" type="array">
+         <obj_property name="ElementShortName">output_D[15:0]</obj_property>
+         <obj_property name="ObjectShortName">output_D[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/output_Q" type="array">
+         <obj_property name="ElementShortName">output_Q[15:0]</obj_property>
+         <obj_property name="ObjectShortName">output_Q[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/intermediate" type="array">
+         <obj_property name="ElementShortName">intermediate[31:0]</obj_property>
+         <obj_property name="ObjectShortName">intermediate[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/bandCounter_D" type="array">
+         <obj_property name="ElementShortName">bandCounter_D[3:0]</obj_property>
+         <obj_property name="ObjectShortName">bandCounter_D[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/bandCounter_Q" type="array">
+         <obj_property name="ElementShortName">bandCounter_Q[3:0]</obj_property>
+         <obj_property name="ObjectShortName">bandCounter_Q[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/channel_D" type="logic">
+         <obj_property name="ElementShortName">channel_D</obj_property>
+         <obj_property name="ObjectShortName">channel_D</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/channel_Q" type="logic">
+         <obj_property name="ElementShortName">channel_Q</obj_property>
+         <obj_property name="ObjectShortName">channel_Q</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/C_S_AXI_ADDR_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/C_S_AXI_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/H_LENGTH" type="array">
+         <obj_property name="ElementShortName">H_LENGTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">H_LENGTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/BAND_NUM" type="array">
+         <obj_property name="ElementShortName">BAND_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BAND_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/RAM_WIDTH" type="array">
+         <obj_property name="ElementShortName">RAM_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/RAM_ADDR_WIDTH" type="array">
+         <obj_property name="ElementShortName">RAM_ADDR_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_ADDR_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/C_S_AXI_DATA_WIDTH_HALF" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH_HALF[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH_HALF[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group218" type="group">
+      <obj_property name="label">ADCSPI</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/SDO" type="logic">
+         <obj_property name="ElementShortName">SDO</obj_property>
+         <obj_property name="ObjectShortName">SDO</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/SDI" type="logic">
+         <obj_property name="ElementShortName">SDI</obj_property>
+         <obj_property name="ObjectShortName">SDI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/CONV" type="logic">
+         <obj_property name="ElementShortName">CONV</obj_property>
+         <obj_property name="ObjectShortName">CONV</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/SCK" type="logic">
+         <obj_property name="ElementShortName">SCK</obj_property>
+         <obj_property name="ObjectShortName">SCK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_ACLK" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ACLK</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ACLK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_ARESETN" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARESETN</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARESETN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_AWADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_AWVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_AWREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_WDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_WDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_WSTRB" type="array">
+         <obj_property name="ElementShortName">S_AXI_WSTRB[3:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WSTRB[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_WVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_WREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_ARADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_ARVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_ARREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_RDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_RDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_RRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_RRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_RVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_RREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_BRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_BRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_BVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/S_AXI_BREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/wrAddr" type="array">
+         <obj_property name="ElementShortName">wrAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">wrAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/wrData" type="array">
+         <obj_property name="ElementShortName">wrData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">wrData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/wr" type="logic">
+         <obj_property name="ElementShortName">wr</obj_property>
+         <obj_property name="ObjectShortName">wr</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/rdAddr" type="array">
+         <obj_property name="ElementShortName">rdAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">rdAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/rdData" type="array">
+         <obj_property name="ElementShortName">rdData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rdData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/rd" type="logic">
+         <obj_property name="ElementShortName">rd</obj_property>
+         <obj_property name="ObjectShortName">rd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/totalBitsD" type="array">
+         <obj_property name="ElementShortName">totalBitsD[6:0]</obj_property>
+         <obj_property name="ObjectShortName">totalBitsD[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/totalBits" type="array">
+         <obj_property name="ElementShortName">totalBits[6:0]</obj_property>
+         <obj_property name="ObjectShortName">totalBits[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/totalCyclesD" type="array">
+         <obj_property name="ElementShortName">totalCyclesD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">totalCyclesD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/totalCycles" type="array">
+         <obj_property name="ElementShortName">totalCycles[31:0]</obj_property>
+         <obj_property name="ObjectShortName">totalCycles[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/regSDOD" type="array">
+         <obj_property name="ElementShortName">regSDOD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">regSDOD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/regSDO" type="array">
+         <obj_property name="ElementShortName">regSDO[31:0]</obj_property>
+         <obj_property name="ObjectShortName">regSDO[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/regSDID" type="array">
+         <obj_property name="ElementShortName">regSDID[31:0]</obj_property>
+         <obj_property name="ObjectShortName">regSDID[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/regSDI" type="array">
+         <obj_property name="ElementShortName">regSDI[31:0]</obj_property>
+         <obj_property name="ObjectShortName">regSDI[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/numOfBitsD" type="array">
+         <obj_property name="ElementShortName">numOfBitsD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">numOfBitsD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/numOfBits" type="array">
+         <obj_property name="ElementShortName">numOfBits[31:0]</obj_property>
+         <obj_property name="ObjectShortName">numOfBits[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/numOfCyclesD" type="array">
+         <obj_property name="ElementShortName">numOfCyclesD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">numOfCyclesD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/numOfCycles" type="array">
+         <obj_property name="ElementShortName">numOfCycles[31:0]</obj_property>
+         <obj_property name="ObjectShortName">numOfCycles[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/rdy" type="logic">
+         <obj_property name="ElementShortName">rdy</obj_property>
+         <obj_property name="ObjectShortName">rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/rdyD" type="logic">
+         <obj_property name="ElementShortName">rdyD</obj_property>
+         <obj_property name="ObjectShortName">rdyD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/readyToStart" type="logic">
+         <obj_property name="ElementShortName">readyToStart</obj_property>
+         <obj_property name="ObjectShortName">readyToStart</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/readyToStartD" type="logic">
+         <obj_property name="ElementShortName">readyToStartD</obj_property>
+         <obj_property name="ObjectShortName">readyToStartD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/nextState" type="array">
+         <obj_property name="ElementShortName">nextState[9:0]</obj_property>
+         <obj_property name="ObjectShortName">nextState[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/currState" type="array">
+         <obj_property name="ElementShortName">currState[9:0]</obj_property>
+         <obj_property name="ObjectShortName">currState[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/C_S_AXI_ADDR_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/C_S_AXI_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/ADCSPI/BITS" type="array">
+         <obj_property name="ElementShortName">BITS[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BITS[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group269" type="group">
+      <obj_property name="label">DACSPI</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/SDO" type="logic">
+         <obj_property name="ElementShortName">SDO</obj_property>
+         <obj_property name="ObjectShortName">SDO</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/SDI" type="logic">
+         <obj_property name="ElementShortName">SDI</obj_property>
+         <obj_property name="ObjectShortName">SDI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/CONV" type="logic">
+         <obj_property name="ElementShortName">CONV</obj_property>
+         <obj_property name="ObjectShortName">CONV</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/SCK" type="logic">
+         <obj_property name="ElementShortName">SCK</obj_property>
+         <obj_property name="ObjectShortName">SCK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_ACLK" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ACLK</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ACLK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_ARESETN" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARESETN</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARESETN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_AWADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_AWVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_AWREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_WDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_WDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_WSTRB" type="array">
+         <obj_property name="ElementShortName">S_AXI_WSTRB[3:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WSTRB[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_WVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_WREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_ARADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARADDR[5:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARADDR[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_ARVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_ARREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_RDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_RDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_RRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_RRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_RVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_RREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_BRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_BRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_BVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/S_AXI_BREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/wrAddr" type="array">
+         <obj_property name="ElementShortName">wrAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">wrAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/wrData" type="array">
+         <obj_property name="ElementShortName">wrData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">wrData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/wr" type="logic">
+         <obj_property name="ElementShortName">wr</obj_property>
+         <obj_property name="ObjectShortName">wr</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/rdAddr" type="array">
+         <obj_property name="ElementShortName">rdAddr[5:0]</obj_property>
+         <obj_property name="ObjectShortName">rdAddr[5:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/rdData" type="array">
+         <obj_property name="ElementShortName">rdData[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rdData[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/rd" type="logic">
+         <obj_property name="ElementShortName">rd</obj_property>
+         <obj_property name="ObjectShortName">rd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/totalBitsD" type="array">
+         <obj_property name="ElementShortName">totalBitsD[6:0]</obj_property>
+         <obj_property name="ObjectShortName">totalBitsD[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/totalBits" type="array">
+         <obj_property name="ElementShortName">totalBits[6:0]</obj_property>
+         <obj_property name="ObjectShortName">totalBits[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/totalCyclesD" type="array">
+         <obj_property name="ElementShortName">totalCyclesD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">totalCyclesD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/totalCycles" type="array">
+         <obj_property name="ElementShortName">totalCycles[31:0]</obj_property>
+         <obj_property name="ObjectShortName">totalCycles[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/regSDOD" type="array">
+         <obj_property name="ElementShortName">regSDOD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">regSDOD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/regSDO" type="array">
+         <obj_property name="ElementShortName">regSDO[31:0]</obj_property>
+         <obj_property name="ObjectShortName">regSDO[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/regSDID" type="array">
+         <obj_property name="ElementShortName">regSDID[31:0]</obj_property>
+         <obj_property name="ObjectShortName">regSDID[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/regSDI" type="array">
+         <obj_property name="ElementShortName">regSDI[31:0]</obj_property>
+         <obj_property name="ObjectShortName">regSDI[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/numOfBitsD" type="array">
+         <obj_property name="ElementShortName">numOfBitsD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">numOfBitsD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/numOfBits" type="array">
+         <obj_property name="ElementShortName">numOfBits[31:0]</obj_property>
+         <obj_property name="ObjectShortName">numOfBits[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/numOfCyclesD" type="array">
+         <obj_property name="ElementShortName">numOfCyclesD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">numOfCyclesD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/numOfCycles" type="array">
+         <obj_property name="ElementShortName">numOfCycles[31:0]</obj_property>
+         <obj_property name="ObjectShortName">numOfCycles[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/rdy" type="logic">
+         <obj_property name="ElementShortName">rdy</obj_property>
+         <obj_property name="ObjectShortName">rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/rdyD" type="logic">
+         <obj_property name="ElementShortName">rdyD</obj_property>
+         <obj_property name="ObjectShortName">rdyD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/readyToStart" type="logic">
+         <obj_property name="ElementShortName">readyToStart</obj_property>
+         <obj_property name="ObjectShortName">readyToStart</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/readyToStartD" type="logic">
+         <obj_property name="ElementShortName">readyToStartD</obj_property>
+         <obj_property name="ObjectShortName">readyToStartD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/nextState" type="array">
+         <obj_property name="ElementShortName">nextState[9:0]</obj_property>
+         <obj_property name="ObjectShortName">nextState[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/currState" type="array">
+         <obj_property name="ElementShortName">currState[9:0]</obj_property>
+         <obj_property name="ObjectShortName">currState[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/C_S_AXI_ADDR_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/C_S_AXI_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/DACSPI/BITS" type="array">
+         <obj_property name="ElementShortName">BITS[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BITS[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group320" type="group">
+      <obj_property name="label">ADCTester</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/Eq_tb/ADCTester1/SCK" type="logic">
+         <obj_property name="ElementShortName">SCK</obj_property>
+         <obj_property name="ObjectShortName">SCK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/SDI" type="logic">
+         <obj_property name="ElementShortName">SDI</obj_property>
+         <obj_property name="ObjectShortName">SDI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/CS_" type="logic">
+         <obj_property name="ElementShortName">CS_</obj_property>
+         <obj_property name="ObjectShortName">CS_</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/SDO" type="logic">
+         <obj_property name="ElementShortName">SDO</obj_property>
+         <obj_property name="ObjectShortName">SDO</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/TestSineWaveChannelL" type="array">
+         <obj_property name="ElementShortName">TestSineWaveChannelL[0:999][15:0]</obj_property>
+         <obj_property name="ObjectShortName">TestSineWaveChannelL[0:999][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/TestSineWaveChannelR" type="array">
+         <obj_property name="ElementShortName">TestSineWaveChannelR[0:999][15:0]</obj_property>
+         <obj_property name="ObjectShortName">TestSineWaveChannelR[0:999][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/i" type="array">
+         <obj_property name="ElementShortName">i[31:0]</obj_property>
+         <obj_property name="ObjectShortName">i[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/j" type="array">
+         <obj_property name="ElementShortName">j[31:0]</obj_property>
+         <obj_property name="ObjectShortName">j[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/ChanSelect" type="array">
+         <obj_property name="ElementShortName">ChanSelect[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ChanSelect[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/SDIReg" type="array">
+         <obj_property name="ElementShortName">SDIReg[15:0]</obj_property>
+         <obj_property name="ObjectShortName">SDIReg[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/SDOReg" type="array">
+         <obj_property name="ElementShortName">SDOReg[15:0]</obj_property>
+         <obj_property name="ObjectShortName">SDOReg[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/TestSineWaveFileL" type="array">
+         <obj_property name="ElementShortName">TestSineWaveFileL[79:0]</obj_property>
+         <obj_property name="ObjectShortName">TestSineWaveFileL[79:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/TestSineWaveFileR" type="array">
+         <obj_property name="ElementShortName">TestSineWaveFileR[79:0]</obj_property>
+         <obj_property name="ObjectShortName">TestSineWaveFileR[79:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/ADCTester1/INPUT_LEN" type="array">
+         <obj_property name="ElementShortName">INPUT_LEN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">INPUT_LEN[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group510" type="group">
+      <obj_property name="label">DACTester</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/Eq_tb/DACTester1/SCK" type="logic">
+         <obj_property name="ElementShortName">SCK</obj_property>
+         <obj_property name="ObjectShortName">SCK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/DACTester1/SDI" type="logic">
+         <obj_property name="ElementShortName">SDI</obj_property>
+         <obj_property name="ObjectShortName">SDI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/DACTester1/CS_" type="logic">
+         <obj_property name="ElementShortName">CS_</obj_property>
+         <obj_property name="ObjectShortName">CS_</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/DACTester1/SDO" type="logic">
+         <obj_property name="ElementShortName">SDO</obj_property>
+         <obj_property name="ObjectShortName">SDO</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/DACTester1/i" type="array">
+         <obj_property name="ElementShortName">i[31:0]</obj_property>
+         <obj_property name="ObjectShortName">i[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/DACTester1/j" type="array">
+         <obj_property name="ElementShortName">j[31:0]</obj_property>
+         <obj_property name="ObjectShortName">j[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/DACTester1/ControlReg" type="array">
+         <obj_property name="ElementShortName">ControlReg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ControlReg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/DACTester1/DataReg" type="array">
+         <obj_property name="ElementShortName">DataReg[15:0]</obj_property>
+         <obj_property name="ObjectShortName">DataReg[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/DACTester1/ChanAData" type="array">
+         <obj_property name="ElementShortName">ChanAData[15:0]</obj_property>
+         <obj_property name="ObjectShortName">ChanAData[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/DACTester1/ChanBData" type="array">
+         <obj_property name="ElementShortName">ChanBData[15:0]</obj_property>
+         <obj_property name="ObjectShortName">ChanBData[15:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group289" type="group">
+      <obj_property name="label">XRAM1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[0].XRAM /clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[0].XRAM /write_enable" type="logic">
+         <obj_property name="ElementShortName">write_enable</obj_property>
+         <obj_property name="ObjectShortName">write_enable</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[0].XRAM /output_data" type="array">
+         <obj_property name="ElementShortName">output_data[15:0]</obj_property>
+         <obj_property name="ObjectShortName">output_data[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[0].XRAM /address" type="array">
+         <obj_property name="ElementShortName">address[8:0]</obj_property>
+         <obj_property name="ObjectShortName">address[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[0].XRAM /input_data" type="array">
+         <obj_property name="ElementShortName">input_data[15:0]</obj_property>
+         <obj_property name="ObjectShortName">input_data[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[0].XRAM /RAM" type="array">
+         <obj_property name="ElementShortName">RAM[511:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM[511:0][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[0].XRAM /RAM_WIDTH" type="array">
+         <obj_property name="ElementShortName">RAM_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[0].XRAM /RAM_ADDR_BITS" type="array">
+         <obj_property name="ElementShortName">RAM_ADDR_BITS[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_ADDR_BITS[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group298" type="group">
+      <obj_property name="label">XRAM2</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[1].XRAM /clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[1].XRAM /write_enable" type="logic">
+         <obj_property name="ElementShortName">write_enable</obj_property>
+         <obj_property name="ObjectShortName">write_enable</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[1].XRAM /output_data" type="array">
+         <obj_property name="ElementShortName">output_data[15:0]</obj_property>
+         <obj_property name="ObjectShortName">output_data[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[1].XRAM /address" type="array">
+         <obj_property name="ElementShortName">address[8:0]</obj_property>
+         <obj_property name="ObjectShortName">address[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[1].XRAM /input_data" type="array">
+         <obj_property name="ElementShortName">input_data[15:0]</obj_property>
+         <obj_property name="ObjectShortName">input_data[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[1].XRAM /RAM" type="array">
+         <obj_property name="ElementShortName">RAM[511:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM[511:0][15:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[1].XRAM /RAM_WIDTH" type="array">
+         <obj_property name="ElementShortName">RAM_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/Eq_tb/Eq1/Axi4LiteEQ1/\genblk2[1].XRAM /RAM_ADDR_BITS" type="array">
+         <obj_property name="ElementShortName">RAM_ADDR_BITS[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_ADDR_BITS[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

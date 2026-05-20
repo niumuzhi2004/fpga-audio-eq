@@ -1,0 +1,65 @@
+# =====================
+# Vivado Generated Files
+# =====================
+
+# Build runs (synthesis, implementation) - can be gigabytes
+*.runs/
+
+# IP cache and generated output products
+*.cache/
+*.gen/
+*.ip_user_files/
+
+# Hardware handoff files
+*.hw/
+
+# Simulation files
+*.sim/
+
+# Vivado temp files
+.Xil/
+*.xil/
+
+# Journal and log files
+*.jou
+*.log
+*.str
+
+# Vivado backup files
+*.backup.jou
+*.backup.log
+
+# =====================
+# Bitstreams & Programming Files
+# =====================
+*.bit
+*.ltx
+*.mcs
+*.prm
+/Vivado/MicroBlaze_wrapper.xsa
+/Vivado/MicroBlaze_wrapper_1.xsa
+/Vivado/MicroBlaze_wrapper_2.xsa
+
+# =====================
+# Vitis / SDK
+# =====================
+*.sdk/
+*.hbs
+RemoteSystemsTempFiles/
+*.launch
+.metadata/
+MicroBlaze_wrapper_1/.metadata/
+MicroBlaze_wrapper_1/microblaze_0/
+MicroBlaze_wrapper_1/logs/
+MicroBlaze_wrapper_1/tempdsa/
+MicroBlaze_wrapper_1/RemoteSystemsTempFiles/
+Equalizer/Debug/
+.analytics
+**/.settings/
+
+
+# =====================
+# OS Generated Files
+# =====================
+.DS_Store
+Thumbs.db
